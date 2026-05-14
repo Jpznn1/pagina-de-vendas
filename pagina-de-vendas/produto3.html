@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <header>
+        <h1>Loja muito boa</h1>
+        <nav> 
+            <a href="index.html">Home</a>
+            <a href="#">Pagamento</a>
+        </nav>
+    </header>
+    <div class="produto">
+        <div class="info">
+            <img src="imagens/produto3.jpg" alt="">
+            <h2>Tênis</h2>
+            <p class="descricao">Tênis nike Air force branco</p>
+            <p class="preco">R$ 119,90</p>
+            <button onclick="comprado()">Comprar</button>
+        </div>
+    </div>
+    <div class="comentarios">
+        <h3>O que nosso clientes dizem</h3>
+        <div class="comentarios_escritos">
+            <p>Faltou opções de cores, mas é muito bonito</p>
+            <span>Victor Hugo</span>
+        </div>
+        <div class="comentarios_escritos">
+            <p>Tênis muito durável</p>
+            <span>Gustavo</span>
+        </div>
+        <div class="comentarios_escritos">
+            <p>Tênis muito confortável</p>
+            <span>Bahia chapeiro</span>
+        </div>
+    </div>
+    <div class="form_comentario">
+        <input type="text" id="nome" placeholder="Seu nome">
+        <textarea id="comentario" placeholder="Escreva seu comentário"></textarea>
+        <button onclick="enviarComentario()">Enviar comentário</button>
+    </div>
+</body>
+</html>
